@@ -1,0 +1,321 @@
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    background-color: linen;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    background-color: linen;
+}
+.logo{
+    color: saddlebrown;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+nav a{
+    color: saddlebrown;
+    text-decoration: none;
+    margin-left: 30px;
+}
+nav a:hover{
+    color: peru;
+}
+.naslov{
+    background-image: url("slike/dnevna.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    box-sizing: border-box;
+    height: 650px;
+    text-align: center;
+    padding-top: 150px;
+    color: white;
+}
+.naslov h1{
+    font-size: 60px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px burlywood;
+    animation-name: pojavljivanje;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+}
+.naslov p{
+    font-size: 20px;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 2px burlywood;
+}
+.naslov a{
+    background-color: linen;
+    color: saddlebrown;
+    padding: 15px 30px;
+    text-decoration: none;
+}
+.naslov a:hover{
+    background-color: tan;
+    color: white;
+}
+.onama {
+    text-align: center;
+    padding: 60px 100px;
+    background-color: linen;
+    color: saddlebrown;
+}
+.onama h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+.onama p {
+    font-size: 18px;
+    line-height: 1.6;
+    width: 750px;
+    line-height: 1.8;
+    margin: 15px auto;
+}
+.projekti {
+    background-color: white;
+    text-align: center;
+    padding: 50px 30px;
+    color: saddlebrown;
+}
+.projekti h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+.galerija {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 30px;
+}
+.projekat img {
+    width: 280px;
+    border-radius: 5px;
+}
+.projekat img:hover {
+    opacity: 0.7;
+}
+
+.projekat h3 {
+    font-size: 24px;
+    font-weight: bold;
+}
+.usluge {
+    background-color: linen;
+    text-align: center;
+    padding: 60px 30px;
+    color: saddlebrown;
+}
+.usluge h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+.usluga {
+    display: inline-block;
+    width: 260px;
+    padding: 25px;
+    margin: 15px;
+    border: 1px solid tan;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.usluga .material-icons {
+    font-size: 45px;
+    color: peru;
+}
+.usluga h3 {
+    font-size: 26px;
+}
+.usluga p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+.usluga:hover {
+    background-color: white;
+}
+.footer-linkovi {
+    margin: 30px;
+}
+
+.footer-linkovi a {
+    color: linen;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.footer-linkovi a:hover {
+    color: tan;
+}
+@keyframes pojavljivanje {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+.naslov-stranice {
+    background-color: tan;
+    color: saddlebrown;
+    text-align: center;
+    padding: 60px 30px;
+}
+.naslov-stranice h1 {
+    font-size: 60px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin: 10px;
+    animation-name: pojavljivanje;
+    animation-duration: 2s;
+}
+.naslov-stranice p {
+    font-size: 18px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+.velika-galerija {
+    padding: 30px;
+    text-align: center;
+}
+.velika-galerija .projekat {
+    display: inline-block;
+    width: 40%;
+    margin: 20px;
+    vertical-align: top;
+}
+.velika-galerija img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.velika-galerija h2 {
+    font-size: 32px;
+    color: saddlebrown;
+}
+.velika-galerija p {
+    width: 400px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.proces {
+    background-color: white;
+    padding: 60px 40px;
+    text-align: center;
+    color: saddlebrown;
+}
+.proces h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+.proces p {
+    margin-bottom: 40px;
+}
+.proces table {
+    width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+}
+.proces th, .proces td {
+    border: 1px solid tan;
+    padding: 20px;
+    text-align: left;
+}
+.proces th {
+    background-color: saddlebrown;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.proces td {
+    background-color: linen;
+}
+.proces tr:hover td {
+    background-color: beige;
+}
+.kontakt-podaci {
+    background-color: linen;
+    color: saddlebrown;
+    text-align: center;
+    padding: 50px 30px;
+}
+.kontakt-podaci h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+.podatak {
+    display: inline-block;
+    width: 280px;
+    margin: 15px;
+    padding: 20px;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+.podatak .material-icons {
+    font-size: 40px;
+    color: peru;
+}
+.podatak h3 {
+    font-size: 28px;
+}
+.podatak p {
+    font-size: 15px;
+}
+.kontakt-forma {
+    background-color: white;
+    padding: 60px 30px;
+    color: saddlebrown;
+    text-align: center;
+}
+.kontakt-forma h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+.kontakt-forma form {
+    width: 550px;
+    margin: auto;
+    padding: 30px;
+    background-color: linen;
+    border: 1px solid tan;
+    border-radius: 5px;
+    text-align: left;
+    box-sizing: border-box;
+}
+.kontakt-forma input,.kontakt-forma select {
+    width: 480px;
+    padding: 12px;
+    margin: 10px 0px 20px 0px;
+    border: 1px solid tan;
+    border-radius: 5px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+.kontakt-forma .dugme {
+    background-color: saddlebrown;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 15px;
+    border: 1px solid saddlebrown;
+}
+.kontakt-forma .dugme:hover {
+    background-color: tan;
+    color: saddlebrown;
+}
+.kontakt-forma label {
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
