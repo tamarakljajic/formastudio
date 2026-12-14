@@ -10,6 +10,9 @@ header{
     padding: 25px 40px;
     background-color: linen;
 }
+h1, h2, h3, .logo {
+    font-family: "Cormorant Garamond", serif;
+}
 .logo{
     color: saddlebrown;
     font-size: 32px;
@@ -94,6 +97,7 @@ nav a:hover{
 }
 .projekat img {
     width: 280px;
+    max-width: 100%;
     border-radius: 5px;
 }
 .projekat img:hover {
@@ -136,6 +140,18 @@ nav a:hover{
 }
 .usluga:hover {
     background-color: white;
+}
+footer {
+    background-color: saddlebrown;
+    color: linen;
+    text-align: center;
+    padding: 40px 20px;
+}
+footer h2 {
+    font-size: 32px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: normal;
 }
 .footer-linkovi {
     margin: 30px;
@@ -307,4 +323,110 @@ nav a:hover{
     font-weight: bold;
     font-size: 14px;
     letter-spacing: 1px;
+}
+.kontakt-forma form {
+    width: 80%;
+    margin: auto;
+    padding: 30px;
+    background-color: linen;
+    border: 1px solid tan;
+    border-radius: 5px;
+    text-align: left;
+    box-sizing: border-box;
+    outline: 1px solid tan;
+    outline-offset: 5px;
+}
+@media screen and (max-width: 768px) {
+
+    header {
+        display: block;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .naslov {
+        height: 500px;
+        padding: 100px 15px 30px;
+    }
+
+    .naslov h1 {
+        font-size: 36px;
+    }
+
+    .naslov p {
+        font-size: 16px;
+    }
+
+    .onama {
+        padding: 30px 15px;
+    }
+
+    .onama p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .galerija {
+        grid-template-columns: auto;
+        row-gap: 30px;
+    }
+
+    .projekat img {
+        width: 100%;
+    }
+
+    .naslov-stranice h1 {
+        font-size: 36px;
+    }
+
+    .velika-galerija {
+        padding: 20px;
+    }
+
+    .velika-galerija .projekat {
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .velika-galerija p {
+        width: 100%;
+    }
+
+    .proces table {
+        width: 100%;
+    }
+
+    .proces th, .proces td {
+        font-size: 12px;
+        padding: 5px;
+        letter-spacing: 0;
+    }
+
+    .usluga, .podatak {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .kontakt-forma {
+        padding: 30px 15px;
+    }
+
+    .kontakt-forma form {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .footer-linkovi a {
+        display: inline-block;
+        margin: 8px;
+    }
 }
